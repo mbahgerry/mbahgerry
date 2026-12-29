@@ -1,16 +1,16 @@
-## Hi there 👋
+# Halo, saya Gerry Damsiki (@mbahgerry) 👋
 
-<!--
-**mbahgerry/mbahgerry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DR NETWORK** • **dataradio.id** • Indonesia
 
-Here are some ideas to get you started:
+Saya membangun dan mengelola portal berita digital **Dataradio.id (DR News)** — menyajikan berita lokal **Kota Depok**, nasional, dan internasional — serta bereksperimen dengan infrastruktur server self-hosted, otomasi redaksi berbasis AI, dan teknologi radio/broadcasting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Fokus Utama
+- 📰 **Media & Newsroom Digital** — Portal berita modern berbasis Next.js, PostgreSQL, Prisma, dan optimasi SEO berita lokal & nasional.
+- 🤖 **AI untuk Produktivitas Redaksi** — Integrasi asisten AI (Google Gemini & Anthropic Claude) untuk penyuntingan naskah, saran kategori/tag, dan ringkasan wawasan.
+- 🖥️ **Self-Hosted & Infrastruktur** — Linux (Debian), Webmin/Virtualmin, Nginx/Apache, PM2, Docker, dan jaringan.
+- 📻 **Broadcast & Audio** — Teknologi streaming radio, SDR/GNU Radio, dan pengolahan audio/voice.
+
+### Tautan
+- 🌐 Website: [www.drnetworks.id](https://www.drnetworks.id)
+- 📰 Portal Berita: [dataradio.id](https://dataradio.id)
+- 💼 GitHub: [@mbahgerry](https://github.com/mbahgerry)
